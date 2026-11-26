@@ -1,4 +1,4 @@
---// Ajay \\--
+--// Kartik \\--
 
 local Players = game:GetService("Players")
 local TweenService = game:GetService("TweenService")
@@ -395,7 +395,7 @@ local TweenService = game:GetService("TweenService")
 local CoreGui = game:GetService("CoreGui")
 
 local gui = Instance.new("ScreenGui")
-gui.Name = "AjLoadingScreen"
+gui.Name = "KartikLoadingScreen"
 gui.Parent = CoreGui
 gui.IgnoreGuiInset = true
 
@@ -473,12 +473,12 @@ SetDefaultNameAndBio()
 --[[
 local Players = game:GetService("Players")
 local TweenService = game:GetService("TweenService")
-local DEV_USER = "Edward_Ajay"
+local DEV_USER = "kartikkagulaam1"
 
 -- Toast Function
 local function createToastEx(msg, color)
     local gui = Instance.new("ScreenGui")
-    gui.Name = "AJ_Alert"
+    gui.Name = "Kartik_Alert"
     gui.Parent = game:GetService("CoreGui")
     gui.DisplayOrder = 999 
 
@@ -550,7 +550,7 @@ end]]
 --===[[ DecCrown ]]===--
 local Players = game:GetService("Players")
 
-local DEV_USERS = {"Edward_Ajay", "", ""}
+local DEV_USERS = {"kartikkagulaam1", "", ""}
 
 local function addCrown(character)
 
@@ -615,7 +615,7 @@ Players.PlayerAdded:Connect(watchPlayer)
 local Players = game:GetService("Players")
 local TweenService = game:GetService("TweenService")
 
-local DEV_USER = "Edward_Ajay"
+local DEV_USER = "kartikkagulaam1"
 
 local crownGui
 
@@ -680,9 +680,9 @@ end
 local Rayfield = loadstring(game:HttpGet("https://sirius.menu/rayfield"))()
 
 local Window = Rayfield:CreateWindow({
-   Name = "🎵 AJ Music Hub",
-   LoadingTitle = "AJ Song Hub",
-   LoadingSubtitle = "Instagram : @4jayyz",
+   Name = "🎵 Kartik Music Hub",
+   LoadingTitle = "Kartik Song Hub",
+   LoadingSubtitle = "Instagram : @kartikcomgod2",
    ConfigurationSaving = {
       Enabled = false
    },
@@ -692,7 +692,7 @@ local Window = Rayfield:CreateWindow({
 
 Rayfield:Notify({
     Title = "Important Notice",
-    Content = "If you want to add your Song on my script or If you find any bugs, DM me on Instagram: @4jayyz",
+    Content = "If you want to add your Song on my script or If you find any bugs, DM me on Instagram: @kartikcomgod2",
     Duration = 10,
     Image = 4483362458,
 })
@@ -710,7 +710,7 @@ game:GetService("Debris"):AddItem(welcomeSound, 10)
 end
 --===[[ End ]]===--
 
---===[[ Aj Music GUI ]]===--
+--===[[ Kartik Music GUI ]]===--
 task.spawn(function()
     task.wait(1) -- wait for rayfield to build UI
 
@@ -731,7 +731,7 @@ end)
 local Players = game:GetService("Players")
 local LocalPlayer = Players.LocalPlayer
 
-local DEV_USERS = {"Edward_Ajay", "musaa_313x", "Edward_Ajay4"}
+local DEV_USERS = {"kartikkagulaam1", "ellyella3", "kartikkagulaam1"}
 getgenv().AJ_SCRIPT_USER = true
 
 
@@ -1084,14 +1084,14 @@ local function createESP(plr)
     if espObjects[plr] then return end
 
     local highlight = Instance.new("Highlight")
-    highlight.Name = "AjESP"
+    highlight.Name = "KartikESP"
     highlight.FillColor = Color3.fromRGB(255,0,0)
     highlight.OutlineColor = Color3.fromRGB(255,255,255)
     highlight.FillTransparency = 0.5
     highlight.Parent = plr.Character
 
     local billboard = Instance.new("BillboardGui")
-    billboard.Name = "AjESPName"
+    billboard.Name = "KartikESPName"
     billboard.Size = UDim2.new(0,200,0,50)
     billboard.AlwaysOnTop = true
     billboard.StudsOffset = Vector3.new(0,3,0)
@@ -1549,7 +1549,7 @@ function OpenCommandsUI()
     end
     
     Rayfield:Notify({
-        Title = "Aj",
+        Title = "Kartik",
         Content = "You Can Write Those Commands In Chat Box",
         Duration = 6
     })
@@ -2425,7 +2425,7 @@ local AntiSitToggleObject = PlaysTb:CreateToggle({
 })
 
 PlaysTb:CreateButton({
-    Name = "Aj Spammer",
+    Name = "Kartik Spammer",
     Callback = function()
     ButtonPSound()
 loadstring(game:HttpGet("https://pastebin.com/raw/bPnmeDGz"))()
@@ -2433,7 +2433,7 @@ loadstring(game:HttpGet("https://pastebin.com/raw/bPnmeDGz"))()
     })
     
 PlaysTb:CreateButton({
-    Name = "Aj Emote Gui",
+    Name = "Kartik Emote Gui",
     Callback = function()
     ButtonPSound()
 loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-Emote-Gui-75782"))()
@@ -3277,7 +3277,7 @@ Settings:CreateButton({
 -- 📜 Credits
 Settings:CreateParagraph({
     Title = "Credits",
-    Content = "AJ (@4jayyz)\nMade for Delta Android Executor"
+    Content = "KARTIK (@kartikcomgod2)\nMade for Delta Android Executor"
 })
 
 
@@ -3898,5 +3898,5 @@ Scripts:CreateButton({
  --📜 Credits
 Scripts:CreateParagraph({
     Title = "Credits",
-    Content = "AJ (@4jayyz)\nMade for Delta Android Executor"
+    Content = "KARTIK (@kartikcomgod2)\nMade for Delta Android Executor"
 })
