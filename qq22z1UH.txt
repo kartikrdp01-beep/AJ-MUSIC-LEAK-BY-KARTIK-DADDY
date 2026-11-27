@@ -3,7 +3,7 @@
 local Players = game:GetService("Players")
 local TweenService = game:GetService("TweenService")
  
-local DEV_USER = "asmitaqueenber"
+local DEV_USER = "kartikkagulaam1"
  
 local crownGui
  
@@ -171,12 +171,12 @@ local DevUser = Instance.new("TextLabel")
 local DevInsta = Instance.new("TextLabel")
 local IconCorner = Instance.new("UICorner")
 
-local TARGET_USERNAME = "Edward_Ajay" 
-local DISPLAY_NAME = "Ajay"
+local TARGET_USERNAME = "kartikkagulaam1" 
+local DISPLAY_NAME = "kartikkagulaam1"
 local INSTA_ID = "---"
 
 ScreenGui.Parent = game:GetService("CoreGui")
-ScreenGui.Name = "AJ_Maintenance"
+ScreenGui.Name = "KARTIK_Maintenance"
 
 MainFrame.Name = "MainFrame"
 MainFrame.Parent = ScreenGui
@@ -719,7 +719,7 @@ task.spawn(function()
     for _,v in pairs(CoreGui:GetDescendants()) do
         if v:IsA("TextLabel") or v:IsA("TextButton") then
             if string.find(v.Text, "Show") then
-                v.Text = "AJ Music GUI"
+                v.Text = "KARTIK Music GUI"
             end
         end
     end
@@ -732,7 +732,7 @@ local Players = game:GetService("Players")
 local LocalPlayer = Players.LocalPlayer
 
 local DEV_USERS = {"kartikkagulaam1", "ellyella3", "kartikkagulaam1"}
-getgenv().AJ_SCRIPT_USER = true
+getgenv().KARTIK_SCRIPT_USER = true
 
 
 local function findPlayerByName(partial)
