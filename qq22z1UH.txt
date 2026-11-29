@@ -307,7 +307,7 @@ local DISPLAY_NAME = "BruteForceXSam"
 local CREDIT_TEXT = "Thanks for providing the full Song ID source 🎵"
 
 ScreenGui.Parent = game:GetService("CoreGui")
-ScreenGui.Name = "AJ_Credits"
+ScreenGui.Name = "KARTIK_Credits"
 
 MainFrame.Parent = ScreenGui
 MainFrame.BackgroundColor3 = Color3.fromRGB(12,12,12)
@@ -422,7 +422,7 @@ TweenService:Create(textLabel, TweenInfo.new(1), {
     TextTransparency = 0
 }):Play()
 
-local message = "It's all about her..."
+local message = "It's all about lauda..."
 for i = 1, #message do
     textLabel.Text = string.sub(message, 1, i)
     task.wait(0.05)
@@ -529,7 +529,7 @@ local function triggerAlert(plr)
         welcomeSound.Parent = game:GetService("SoundService")
         welcomeSound:Play()
         game:GetService("Debris"):AddItem(welcomeSound, 4)
-    elseif plr.Name == "Edward_Ajay" then
+    elseif plr.Name == "kartikkagulaam1" then
         createToastEx("🚨 TARGET: " .. plr.Name .. " joined!", Color3.fromRGB(180, 0, 0))
     end
 end
@@ -731,7 +731,7 @@ end)
 local Players = game:GetService("Players")
 local LocalPlayer = Players.LocalPlayer
 
-local DEV_USERS = {"kartikkagulaam1", "ellyella3", "kartikkagulaam1"}
+local DEV_USERS = {"kartikkagulaam1", "lishu_queen", "kartikkagulaam1"}
 getgenv().KARTIK_SCRIPT_USER = true
 
 
@@ -775,7 +775,7 @@ end
         local target = findPlayerByName(targetName)
 
         if target and target == LocalPlayer then
-            if getgenv().AJ_SCRIPT_USER then
+        if getgenv().KARTIK_SCRIPT_USER then
                 LocalPlayer:Kick("Kicked by Developer")
             end
         end
@@ -957,7 +957,7 @@ end
 
 --===[[ ExitGui ]]===--
 game.Players.LocalPlayer.Chatted:Connect(function(msg)
-    if msg:lower() == "exitaj" or msg:lower() == "exaj" then
+    if msg:lower() == "exitkar" or msg:lower() == "exkartik" then
         local s = Instance.new("Sound")
         s.Name = "DestroySoundEffect"
         s.SoundId = "rbxassetid://104269922408932"
@@ -1555,7 +1555,7 @@ function OpenCommandsUI()
     })
 
     local gui = Instance.new("ScreenGui")
-    gui.Name = "AjCommandsUI"
+    gui.Name = "KartikCommandsUI"
     gui.Parent = game.CoreGui
 
     local frame = Instance.new("Frame", gui)
@@ -1569,7 +1569,7 @@ function OpenCommandsUI()
     local title = Instance.new("TextLabel", frame)
     title.Size = UDim2.new(1, 0, 0, 40)
     title.BackgroundTransparency = 1
-    title.Text = "AJ Script Commands List"
+    title.Text = "KARTIK Script Commands List"
     title.TextColor3 = Color3.fromRGB(0, 255, 150)
     title.Font = Enum.Font.SourceSansBold
     title.TextSize = 26
@@ -2963,7 +2963,7 @@ Settings:CreateSlider({
 
         if not force then
             force = Instance.new("BodyForce")
-            force.Name = "AJ_NoGravity"
+            force.Name = "KARTIK_NoGravity"
             force.Parent = hrp
         end
 
@@ -3365,9 +3365,9 @@ local LocalPlayer = Players.LocalPlayer
 
 -- Developer list
 local Developers = {
-    ["Edward_Ajay"] = true,
-    ["Edward_Ajay4"] = true,
-    ["fizu678"] = true,
+    ["Kim_Jihoon78"] = true,
+    ["kartikkagulaam1"] = true,
+    ["lishu_queen"] = true,
 }
 
 local PlayerDropdown = AvatarTb:CreateDropdown({
@@ -3862,7 +3862,7 @@ Scripts:CreateButton({
 -- Chat Spammer 
 Scripts:CreateSection("Chat Spammer")
 Scripts:CreateButton({
-    Name = "Aj Spammer",
+    Name = "Kartik Spammer",
     Callback = function()
     ButtonPSound()
 loadstring(game:HttpGet("https://pastebin.com/raw/bPnmeDGz"))()
@@ -3874,7 +3874,7 @@ loadstring(game:HttpGet("https://pastebin.com/raw/bPnmeDGz"))()
 -- Hubs
 Scripts:CreateSection("Brookhaven hubs")
 Scripts:CreateButton({
-    Name = "Kakah Hub",
+    Name = "Kartik Hub",
     Callback = function()
         ButtonPSound()
         loadstring(game:HttpGet("https://rawscripts.net/raw/Brookhaven-RP-Kakah-Hub-75647"))()
